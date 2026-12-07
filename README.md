@@ -9,6 +9,10 @@ The Fullscreen functionality utilizes `WindowInsetsControllerCompat` to manage i
 
 ## Compatibility
 
+- **Plugin version 0.0.21**  
+  This version is updated for **Capacitor 9**.  
+  Requires **Android 8.0 (API 26) and above** and **Java 21**.
+
 - **Plugin version 0.0.20**  
   This version is updated for **Capacitor 8**.  
   Requires **Android 7.0 (API 24) and above** and **Java 21**.

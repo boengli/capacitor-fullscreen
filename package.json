@@ -1,6 +1,6 @@
 {
     "name": "@boengli/capacitor-fullscreen",
-    "version": "0.0.20",
+    "version": "0.0.21",
     "description": "Launches capacitor app in fullscreen (immersive) mode.",
     "types": "dist/index.d.ts",
     "main": "dist/index.js",
@@ -16,12 +16,12 @@
     "author": "R. Lutz (https://github.com/boengli)",
     "license": "MIT",
     "peerDependencies": {
-      "@capacitor/core": ">=8.0.0"
+      "@capacitor/core": ">=9.0.0"
     },
     "devDependencies": {
-      "@capacitor/android": "^8.0.0",
-      "@capacitor/core": "^8.0.0",
-      "@capacitor/cli": "^8.0.0",
+      "@capacitor/android": "^9.0.0",
+      "@capacitor/core": "^9.0.0",
+      "@capacitor/cli": "^9.0.0",
       "typescript": "^5.3.3"
     },
     "capacitor": {
